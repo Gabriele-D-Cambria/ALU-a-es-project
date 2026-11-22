@@ -29,14 +29,36 @@ component REG is
   );
 end component;
 
-signal register_en   : std_logic;
-signal register_out  : std_logic_vector(7 downto 0);
+signal register_en    : std_logic;
+signal register_out   : std_logic_vector(7 downto 0);
+signal addition       : std_logic_vector(7 downto 0);
+signal bitwise_not    : std_logic_vector(7 downto 0);
+signal bitwise_and    : std_logic_vector(7 downto 0);
+signal bitwise_or     : std_logic_vector(7 downto 0);
 
-signal out_bundle     : std_logic_vector(8 downto 0);
+signal lshift_left    : std_logic_vector(7 downto 0);
+signal lshift_right   : std_logic_vector(7 downto 0);
+signal ashift_right   : std_logic_vector(7 downto 0);
+
+signal compare        : std_logic_vector(7 downto 0);
 
 begin
 
   register_en <= invalid when op_code = "0001" else '0';
+
+  addition <= register_out + indata;
+
+  bitwise_not <= not indata;
+
+  bitwise_and <= register_out and indata;
+
+  bitwise_or  <= register_out or indata;
+
+  lshift_left   <= indata(6 downto 0) & '0';
+  lshift_right  <= '0' & indata(7 downto 1);
+  ashift_right  <= indata(7) & indata(7 downto 1);
+
+  compare <= register_out - indata;
 
 i_REG: REG
     generic map(
@@ -50,8 +72,16 @@ i_REG: REG
       d_out => register_out
     );
 
-  with op_code select out_bundle <=
-    '1' & register_out when "0001",
+  with op_code select outdata <=
+    register_out  when "0001",
+    addition      when "0010",
+    bitwise_not   when "0011",
+    bitwise_and   when "0100",
+    bitwise_or    when "0101",
+    lshift_left   when "0110",
+    lshift_right  when "0111",
+    ashift_right  when "1000",
+    compare       when "1001",
     (others => '0') when others;
 
 end architecture;
