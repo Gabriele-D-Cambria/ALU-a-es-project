@@ -6,9 +6,7 @@ library std;
 use std.textio.all;
 use std.standard.all;
 
-/**
-* D-Flip-flop register with enable and positive reset
-*/
+-- D-Flip-flop register with enable and positive reset
 entity REG is
   generic (
     N : integer := 8

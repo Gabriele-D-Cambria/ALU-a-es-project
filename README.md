@@ -123,10 +123,19 @@ be set to `1`.
 > With the old code, it would have been necessary to have three logic ports
 > (`op_code == "1001" or op_code == "0010"`) (two four gate AND and a two gate
 > `OR` port)
+>
+> Moreover, I am able to use the same adder circuit for both addition
+> and comparison operation, reducing the number of logic gates of the ALU.
 
 ### Compare Operation (1001)
 
 When `opcode == 1001`, the ALU will perform a **comparison** between the
 `indata` and the internal `REG` value.
 
-If the two operands are equal, the _zero flag_ (`zflag`) will be set to `1`.
+This operation will produce on `outdata`:
+
+- `0x00`: if `REG` == `indata`
+- `0x01`: if `REG` < `indata`
+- `0xFF`: if `REG` > `indata`
+
+If the two operands are equal, also the _zero flag_ (`zflag`) will be set to `1`.

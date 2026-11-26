@@ -4,18 +4,18 @@ use ieee.numeric_std.all;
 
 entity ALU is
   port (
-    clk       : in  std_logic;
-    rst       : in  std_logic;
-    op_code   : in  std_logic_vector(3 downto 0);
-    indata    : in  std_logic_vector(7 downto 0);
+    clk        : in  std_logic;
+    rst        : in  std_logic;
+    op_code    : in  std_logic_vector(3 downto 0);
+    indata     : in  std_logic_vector(7 downto 0);
     in_valid   : in  std_logic;
-    outdata   : out std_logic_vector(7 downto 0);
-    Zflag     : out std_logic;
+    outdata    : out std_logic_vector(7 downto 0);
+    zflag      : out std_logic;
     out_valid  : out std_logic
   );
 end entity;
 
-architecture arch of ALU is
+architecture rtl of ALU is
 
 component REG is
   generic (
@@ -32,13 +32,22 @@ end component;
 
 signal reg_en         : std_logic;
 signal reg_out        : std_logic_vector(7 downto 0);
-signal addition       : std_logic_vector(7 downto 0);
 signal bitwise_not    : std_logic_vector(7 downto 0);
 signal bitwise_and    : std_logic_vector(7 downto 0);
 signal bitwise_or     : std_logic_vector(7 downto 0);
 signal lshift_left    : std_logic_vector(7 downto 0);
 signal lshift_right   : std_logic_vector(7 downto 0);
 signal ashift_right   : std_logic_vector(7 downto 0);
+
+-- Optimization to use a single addition circuit for both
+-- addition and comparison operations.
+-- I use a 9-bit signed representation to avoid any kind of
+-- overflow in both operations.
+-- The reuslts will be recovered by the truncation to 8-bit.
+signal first_operand  : signed(8 downto 0);
+signal second_operand : signed(8 downto 0);
+signal add_sub_result : signed(8 downto 0) := (others => '0');
+signal addition       : std_logic_vector(7 downto 0);
 signal compare        : std_logic_vector(7 downto 0);
 
 signal outdata_reg_in : std_logic_vector(7 downto 0);
@@ -47,18 +56,8 @@ signal valid_reg_in   : std_logic;
 signal zflag_reg_in   : std_logic;
 
 begin
-
+  -- Piloting the enable of the register
   reg_en <= in_valid when op_code = "0001" else '0';
-
-  bitwise_not <= not indata;
-  bitwise_and <= reg_out and indata;
-  bitwise_or  <= reg_out or indata;
-  lshift_left   <= indata(6 downto 0) & '0';
-  lshift_right  <= '0' & indata(7 downto 1);
-  ashift_right  <= indata(7) & indata(7 downto 1);
-
-  addition <= std_logic_vector(signed(reg_out) + signed(indata));
-  compare <= std_logic_vector(signed(reg_out) - signed(indata));
 
 i_REG: REG
     generic map(
@@ -71,6 +70,35 @@ i_REG: REG
       d_in  => indata,
       d_out => reg_out
     );
+
+  -- Trivial Operations
+  bitwise_not   <= not indata;
+  bitwise_and   <= reg_out and indata;
+  bitwise_or    <= reg_out or indata;
+  lshift_left   <= indata(6 downto 0) & '0';
+  lshift_right  <= '0' & indata(7 downto 1);
+  ashift_right  <= indata(7) & indata(7 downto 1);
+
+  first_operand  <= signed(indata(7) & indata);
+  second_operand <= signed(reg_out(7) & reg_out);
+  
+  -- The operations are now coded as:
+  --  - Addition: 1000
+  --  - Comparison: 1001
+  add_sub_result <= first_operand + second_operand when
+                  op_code(0) = '0'
+                  else first_operand - second_operand;
+
+  -- Going back to 8-bit results
+  addition <= std_logic_vector(add_sub_result(7 downto 0));
+
+  -- Comparison operation is coded as:
+  --   0 if equal
+  --  -1 if REG > indata
+  --  +1 if REG < indata
+  compare <= x"00" when add_sub_result = 0 else
+             x"FF" when add_sub_result(8) = '1' else    -- indata < REG
+             x"01";                                     -- indata > REG
 
   with op_code select outdata_reg_in <=
     indata        when "0001",
