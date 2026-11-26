@@ -1,0 +1,30 @@
+# --- Questa / ModelSim ---
+
+modelsim/work/
+modelsim/transcript
+modelsim/*.wlf
+modelsim/wlft*
+modelsim/*.mpf
+modelsim/*.cr.mti
+modelsim/*.vstf
+modelsim/modelsim.ini
+
+# --- Xilinx Vivado ---
+
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+vivado/*.cache/
+vivado/*.gen/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.runs/
+vivado/*.sim/
+vivado/*.srcs/
+vivado/*.xpr
+vivado/*.bit
+vivado/*.dcp
+vivado/webtalk*
+vivado/usage_statistics_webtalk.*
