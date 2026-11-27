@@ -158,7 +158,7 @@ i_ZFLAG: REG
   --  - in_valid = '1' (The input data is valid)
   --  - op_code(3) = '0' or op_code(3 downto 1) = "100" (The operation one of the supported ones)
   valid_reg_in <= in_valid
-                  when in_valid = '1' and (op_code(3) = '0' or op_code(3 downto 1) = "100")
+                  when op_code(3) = '0' or op_code(3 downto 1) = "100"
                   else '0';
 
 i_VALID: REG
