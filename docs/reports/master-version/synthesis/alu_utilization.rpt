@@ -1,9 +1,9 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date         : Tue Dec  1 18:44:23 2026
+| Date         : Thu Dec 10 18:44:42 2026
 | Host         : gabrieledc-hppavilionx360 running 64-bit Manjaro Linux
-| Command      : report_utilization -file ../docs/Synthesis/alu_utilization.rpt
+| Command      : report_utilization -file ../docs/reports/master-version/synthesis/alu_utilization.rpt
 | Design       : ALU
 | Device       : xc7z010clg400-1
 | Speed File   : -1
@@ -95,7 +95,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-----------------------------+------+-------+------------+-----------+-------+
 |          Site Type          | Used | Fixed | Prohibited | Available | Util% |
 +-----------------------------+------+-------+------------+-----------+-------+
-| Bonded IOB                  |   25 |     0 |          0 |       100 | 25.00 |
+| Bonded IOB                  |    0 |     0 |          0 |       100 |  0.00 |
 | Bonded IPADs                |    0 |     0 |          0 |         2 |  0.00 |
 | Bonded IOPADs               |    0 |     0 |          0 |       130 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |          0 |         2 |  0.00 |
@@ -118,7 +118,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| BUFGCTRL   |    1 |     0 |          0 |        32 |  3.13 |
+| BUFGCTRL   |    0 |     0 |          0 |        32 |  0.00 |
 | BUFIO      |    0 |     0 |          0 |         8 |  0.00 |
 | MMCME2_ADV |    0 |     0 |          0 |         2 |  0.00 |
 | PLLE2_ADV  |    0 |     0 |          0 |         2 |  0.00 |
@@ -153,14 +153,11 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | LUT6     |   23 |                 LUT |
 | FDCE     |   18 |        Flop & Latch |
-| IBUF     |   15 |                  IO |
-| OBUF     |   10 |                  IO |
 | LUT3     |   10 |                 LUT |
 | LUT5     |    6 |                 LUT |
 | LUT4     |    3 |                 LUT |
 | CARRY4   |    3 |          CarryLogic |
 | LUT1     |    1 |                 LUT |
-| BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 
 
