@@ -43,7 +43,7 @@ signal ashift_right   : std_logic_vector(7 downto 0);
 -- addition and comparison operations.
 -- I use a 9-bit signed representation to avoid any kind of
 -- overflow in both operations.
--- The reuslts will be recovered by the truncation to 8-bit.
+-- The results will be recovered by the truncation to 8-bit.
 signal first_operand  : signed(8 downto 0);
 signal second_operand : signed(8 downto 0);
 signal add_sub_result : signed(8 downto 0) := (others => '0');
@@ -154,7 +154,7 @@ i_ZFLAG: REG
     d_out(0) => zflag
   );
 
-  -- The conditions for enablig the out_valid register are the following:
+  -- The conditions for enabling the out_valid register are the following:
   --  - in_valid = '1' (The input data is valid)
   --  - op_code(3) = '0' or op_code(3 downto 1) = "100" (The operation one of the supported ones)
   valid_reg_in <= in_valid
