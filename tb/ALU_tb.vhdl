@@ -84,7 +84,7 @@ begin
       indata_ext    <= data_in;
       in_valid_ext  <= valid_in;
 
-      -- Wait for the ALU tu register the operation
+      -- Wait for the ALU to register the operation
       wait until rising_edge(clk);
       wait for 1 ns;
 
@@ -187,7 +187,7 @@ begin
     apply_and_check("CMP: -128 < +127",         OP_CMP,   x"80", '1', x"FF", '0', '1');
 
     -- =======================
-    -- 6. INVALID OPCODES, HOLD and idle
+    -- 8. INVALID OPCODES, HOLD and idle
     -- =======================
 
     apply_and_check("LOAD 0x42 (ref)",          OP_LOAD,  x"42", '1', x"42", '0', '1');
@@ -197,7 +197,7 @@ begin
     apply_and_check("NOP (idle)",               OP_NOP,  x"01", '0', x"42", '0', '0');
 
     -- =======================
-    -- 7. RESET MID-OPERATION
+    -- 9. RESET MID-OPERATION
     -- =======================
 
     reset <= '1';

@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1353.4486 688.00354"
+   width="1353.4486"
+   height="688.00354"
+   version="1.1"
+   id="svg91"
+   sodipodi:docname="img.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   inkscape:export-filename="RTL-general-scheme.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview91"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.70223018"
+     inkscape:cx="716.28935"
+     inkscape:cy="369.53695"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg91" />
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="Dot"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Dot"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="M 5,0 C 5,2.76 2.76,5 0,5 -2.76,5 -5,2.76 -5,0 c 0,-2.76 2.3,-5 5,-5 2.76,0 5,2.24 5,5 z"
+         sodipodi:nodetypes="sssss"
+         id="path17" />
+    </marker>
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="7"
+       refY="5"
+       markerWidth="6"
+       markerHeight="6"
+       orient="auto-start-reverse"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M 0,1.5 9,5 0,8.5 Z"
+         fill="#1e293b"
+         id="path1" />
+    </marker>
+    <marker
+       id="arrow-ctrl"
+       viewBox="0 0 10 10"
+       refX="7"
+       refY="5"
+       markerWidth="6.5"
+       markerHeight="6.5"
+       orient="auto-start-reverse"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M 0,1.5 9,5 0,8.5 Z"
+         fill="#6d28d9"
+         id="path2" />
+    </marker>
+    <style
+       id="style2">
+      .bg { fill: #ffffff; }
+      .entity-box { fill: #f8fafc; stroke: #475569; stroke-width: 2; stroke-dasharray: 8 5; rx: 8; }
+      .reg-box { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 2; rx: 6; }
+      .comb-box { fill: #ecfdf5; stroke: #047857; stroke-width: 2; rx: 6; }
+      .mux-box { fill: #fffbeb; stroke: #b45309; stroke-width: 2; stroke-linejoin: round; }
+      .ctrl-box { fill: #f5f3ff; stroke: #6d28d9; stroke-width: 2; rx: 6; }
+      .bus { fill: none; stroke: #1e293b; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+      .wire { fill: none; stroke: #1e293b; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ctrl-wire { fill: none; stroke: #6d28d9; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .slash { stroke: #1e293b; stroke-width: 1.6; }
+      .dot { fill: #1e293b; }
+      .ctrl-dot { fill: #6d28d9; }
+      .title-entity { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #0f172a; }
+      .box-title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+      .box-sub { font-family: 'DejaVu Sans Mono', monospace; font-size: 11.5px; fill: #334155; text-anchor: middle; }
+      .port-lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 13px; font-weight: bold; fill: #0f172a; }
+      .sig-lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 11.5px; fill: #1e293b; }
+      .ctrl-lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 11.5px; fill: #5b21b6; }
+      .pin-lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 11px; fill: #334155; }
+      .width-lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 10.5px; font-weight: bold; fill: #0f172a; }
+    </style>
+    <marker
+       id="arrow-ctrl-3"
+       viewBox="0 0 10 10"
+       refX="7"
+       refY="5"
+       markerWidth="6.5"
+       markerHeight="6.5"
+       orient="auto-start-reverse"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M 0,1.5 9,5 0,8.5 Z"
+         fill="#6d28d9"
+         id="path2-6" />
+    </marker>
+    <marker
+       id="arrow-ctrl-35"
+       viewBox="0 0 10 10"
+       refX="7"
+       refY="5"
+       markerWidth="6.5"
+       markerHeight="6.5"
+       orient="auto-start-reverse"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M 0,1.5 9,5 0,8.5 Z"
+         fill="#6d28d9"
+         id="path2-62" />
+    </marker>
+    <marker
+       id="arrow-0"
+       viewBox="0 0 10 10"
+       refX="7"
+       refY="5"
+       markerWidth="6"
+       markerHeight="6"
+       orient="auto-start-reverse"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M 0,1.5 9,5 0,8.5 Z"
+         fill="#1e293b"
+         id="path1-9" />
+    </marker>
+  </defs>
+  <rect
+     style="fill:#ffffff;fill-opacity:1;stroke:#6d28d9;stroke-width:1.43209;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+     id="rect136"
+     width="1352.0165"
+     height="686.57147"
+     x="0.71604502"
+     y="0.71604502" />
+  <g
+     id="g121"
+     transform="matrix(0.99996465,0,0,1.038432,9.797766,-6.9858864)">
+    <rect
+       class="entity-box"
+       x="121"
+       y="19.1546"
+       width="1075.938"
+       height="627.82684"
+       id="rect3" />
+    <text
+       class="title-entity"
+       x="132"
+       y="42"
+       id="text3">ALU (Top-Level Entity)</text>
+  </g>
+  <text
+     class="port-lbl"
+     x="19.774471"
+     y="125.89791"
+     id="text4">indata[7:0]</text>
+  <line
+     class="slash"
+     x1="65.774475"
+     y1="141.89792"
+     x2="75.774475"
+     y2="129.89792"
+     id="line5" />
+  <text
+     class="width-lbl"
+     x="66.767532"
+     y="152.32327"
+     id="text5">8</text>
+  <text
+     class="port-lbl"
+     x="19.774471"
+     y="559.89789"
+     id="text6">op_code[3:0]</text>
+  <line
+     class="slash"
+     x1="65.774475"
+     y1="575.89789"
+     x2="75.774475"
+     y2="563.89789"
+     id="line7" />
+  <text
+     class="width-lbl"
+     x="67.151459"
+     y="583.77142"
+     id="text7">4</text>
+  <text
+     class="port-lbl"
+     x="19.774471"
+     y="599.89789"
+     id="text8">in_valid</text>
+  <text
+     class="port-lbl"
+     x="19.774471"
+     y="631.89789"
+     id="text9">clk</text>
+  <line
+     class="wire"
+     x1="17.458296"
+     y1="637.90808"
+     x2="127.63106"
+     y2="637.90808"
+     marker-end="url(#arrow)"
+     id="line9" />
+  <text
+     class="pin-lbl"
+     x="137.91663"
+     y="655.2124"
+     id="text10">(to all REGs)</text>
+  <text
+     class="port-lbl"
+     x="19.774471"
+     y="653.89789"
+     id="text11">rst</text>
+  <line
+     class="wire"
+     x1="17.461092"
+     y1="659.98639"
+     x2="128.12961"
+     y2="659.98639"
+     marker-end="url(#arrow)"
+     id="line11" />
+  <text
+     class="pin-lbl"
+     x="5.6026802"
+     y="672.25885"
+     id="text12">(async active-high)</text>
+  <text
+     class="sig-lbl"
+     x="414.56805"
+     y="71.882034"
+     id="text13">indata[7:0]</text>
+  <g
+     id="g111"
+     transform="translate(5.7744719,2.9455506)">
+    <rect
+       class="reg-box"
+       x="195"
+       y="82"
+       width="130"
+       height="104"
+       id="rect16" />
+    <text
+       class="box-title"
+       x="260"
+       y="106"
+       id="text16">i_REG</text>
+    <text
+       class="box-sub"
+       x="287.05664"
+       y="177.82533"
+       id="text17">REG (N = 8)</text>
+    <text
+       class="pin-lbl"
+       x="200.21996"
+       y="136.06235"
+       id="text18">d_in</text>
+    <text
+       class="pin-lbl"
+       x="199.15193"
+       y="174.10429"
+       id="text19">en</text>
+    <text
+       class="pin-lbl"
+       x="290"
+       y="132"
+       id="text20">d_out</text>
+    <polygon
+       points="234,177 240,186 228,186 "
+       fill="none"
+       stroke="#1e293b"
+       stroke-width="1.5"
+       id="polygon20" />
+    <text
+       class="pin-lbl"
+       x="224"
+       y="198"
+       id="text21">clk</text>
+    <line
+       class="wire"
+       x1="285"
+       y1="186"
+       x2="285"
+       y2="196"
+       id="line21" />
+    <text
+       class="pin-lbl"
+       x="275"
+       y="207"
+       id="text22">rst</text>
+  </g>
+  <text
+     class="sig-lbl"
+     x="331.53693"
+     y="114.59328"
+     id="text23">reg_out[7:0]</text>
+  <g
+     id="g117"
+     transform="translate(35.955028,5.5628436)">
+    <line
+       class="slash"
+       x1="336"
+       y1="134"
+       x2="344"
+       y2="122"
+       id="line24" />
+    <text
+       class="width-lbl"
+       x="337"
+       y="119"
+       id="text24">8</text>
+  </g>
+  <g
+     id="g113"
+     transform="matrix(0.9995342,0,0,0.9995342,57.775598,38.582238)">
+    <rect
+       class="comb-box"
+       x="355.94876"
+       y="77.910324"
+       width="218.10252"
+       height="108.41685"
+       id="rect24" />
+    <text
+       class="box-title"
+       x="464.689"
+       y="105"
+       id="text25">Bitwise &amp; Shift Units</text>
+    <text
+       class="box-sub"
+       x="464.60977"
+       y="124.10609"
+       id="text26">NOT, AND, OR</text>
+    <text
+       class="box-sub"
+       x="464.39639"
+       y="144.6255"
+       id="text27">LSL, LSR, ASR</text>
+    <text
+       class="box-sub"
+       x="465.00003"
+       y="164.36441"
+       id="text28">(6 x 8-bit parallel paths)</text>
+  </g>
+  <g
+     id="g116"
+     transform="translate(87.841042,14.442099)">
+    <line
+       class="slash"
+       x1="582"
+       y1="164"
+       x2="590"
+       y2="152"
+       id="line29" />
+    <text
+       class="width-lbl"
+       x="576.62811"
+       y="145.15193"
+       id="text29">6x8</text>
+  </g>
+  <g
+     id="g112"
+     transform="matrix(1.0016068,0,0,1.0016068,55.61035,-7.7675084)">
+    <rect
+       class="comb-box"
+       x="357.37604"
+       y="242.97238"
+       width="217.64706"
+       height="72.941177"
+       id="rect29" />
+    <text
+       class="box-title"
+       x="466.29871"
+       y="269"
+       id="text30">Sign Extension (8b → 9b)</text>
+    <text
+       class="box-sub"
+       x="467.11487"
+       y="292.16367"
+       id="text31">operand(7) &amp; operand[7:0]</text>
+  </g>
+  <g
+     id="g118"
+     transform="matrix(1.0016068,0,0,1.0016068,-70.498651,22.283821)">
+    <rect
+       class="comb-box"
+       x="379.23117"
+       y="338.17648"
+       width="217.64706"
+       height="84.705879"
+       id="rect34" />
+    <text
+       class="box-title"
+       x="488.04443"
+       y="362"
+       id="text35">Shared 9-bit ADD / SUB</text>
+    <text
+       class="box-sub"
+       x="488.17542"
+       y="383.38931"
+       id="text36">CARRY4 Chain</text>
+    <text
+       class="box-sub"
+       x="487.95081"
+       y="401.09335"
+       id="text37">0: A + B | 1: A - B</text>
+  </g>
+  <text
+     class="sig-lbl"
+     x="610.03607"
+     y="375.97894"
+     id="text39">addition[7:0]</text>
+  <g
+     id="g115"
+     transform="translate(-8.1044041,-50.22878)">
+    <line
+       class="slash"
+       x1="566"
+       y1="438"
+       x2="574"
+       y2="426"
+       id="line39" />
+    <text
+       class="width-lbl"
+       x="566"
+       y="423"
+       id="text40">8</text>
+  </g>
+  <g
+     id="g126"
+     transform="translate(-66.527927,33.00208)">
+    <rect
+       class="comb-box"
+       x="375.08365"
+       y="455.08365"
+       width="217.8327"
+       height="61.832699"
+       id="rect40" />
+    <text
+       class="box-title"
+       x="483.67188"
+       y="478"
+       id="text41">Compare Decoder</text>
+    <text
+       class="box-sub"
+       x="484.01685"
+       y="496.7439"
+       id="text42">0x00 | 0xFF (bit 8) | 0x01</text>
+  </g>
+  <text
+     class="sig-lbl"
+     x="610.7287"
+     y="436.25739"
+     id="text43">compare[7:0]</text>
+  <g
+     id="g114"
+     transform="translate(100.91268,17.897913)">
+    <polygon
+       class="mux-box"
+       points="688,465 615,508 615,75 688,118 "
+       id="polygon43" />
+    <text
+       class="box-title"
+       x="651"
+       y="275"
+       id="text44">10:1</text>
+    <text
+       class="box-title"
+       x="651"
+       y="294"
+       id="text45">MUX</text>
+    <text
+       class="pin-lbl"
+       x="620"
+       y="106.16406"
+       id="text46">0001</text>
+    <text
+       class="pin-lbl"
+       x="620"
+       y="158.16406"
+       id="text47">0010..0111</text>
+    <text
+       class="pin-lbl"
+       x="620"
+       y="369"
+       id="text48">1000</text>
+    <text
+       class="pin-lbl"
+       x="620"
+       y="429"
+       id="text49">1001</text>
+    <text
+       class="pin-lbl"
+       x="620"
+       y="478.35742"
+       id="text50">others</text>
+  </g>
+  <text
+     class="sig-lbl"
+     x="643.83118"
+     y="496.43307"
+     id="text51">0x00</text>
+  <text
+     class="sig-lbl"
+     x="814.30493"
+     y="279.89792"
+     id="text52">outdata_reg_in[7:0]</text>
+  <line
+     class="slash"
+     x1="891.25366"
+     y1="295.89792"
+     x2="899.25366"
+     y2="283.89792"
+     id="line52" />
+  <text
+     class="width-lbl"
+     x="890.89764"
+     y="307.95456"
+     id="text53">8</text>
+  <g
+     id="g108"
+     transform="translate(136.64947,17.897913)">
+    <rect
+       class="ctrl-box"
+       x="430"
+       y="535"
+       width="245"
+       height="92"
+       id="rect55" />
+    <text
+       class="box-title"
+       x="552"
+       y="558"
+       id="text56">Control &amp; Flag Decode</text>
+    <text
+       class="box-sub"
+       x="552"
+       y="578"
+       id="text57">reg_en, outdata_reg_en</text>
+    <text
+       class="box-sub"
+       x="552"
+       y="596"
+       id="text58">zflag_reg_in, valid_reg_in</text>
+    <text
+       class="box-sub"
+       x="552"
+       y="614"
+       id="text59">(NOP &amp; invalid opcode gating)</text>
+  </g>
+  <text
+     class="sig-lbl"
+     x="215.66116"
+     y="384.8299"
+     id="text60">op_code[0]</text>
+  <text
+     class="ctrl-lbl"
+     x="157.37537"
+     y="169.11742"
+     id="text61">reg_en</text>
+  <g
+     id="g91"
+     transform="translate(175.77447,17.897913)">
+    <rect
+       class="reg-box"
+       x="835"
+       y="232"
+       width="135"
+       height="90"
+       id="rect64" />
+    <text
+       class="box-title"
+       x="902"
+       y="256"
+       id="text65">i_OUT</text>
+    <text
+       class="box-sub"
+       x="931.70483"
+       y="314.78821"
+       id="text66">REG (N = 8)</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="276"
+       id="text67">d_in</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="304"
+       id="text68">en</text>
+    <text
+       class="pin-lbl"
+       x="932"
+       y="276"
+       id="text69">d_out</text>
+    <polygon
+       points="878,313 884,322 872,322 "
+       fill="none"
+       stroke="#1e293b"
+       stroke-width="1.5"
+       id="polygon69" />
+    <text
+       class="pin-lbl"
+       x="868"
+       y="334"
+       id="text70">clk</text>
+    <line
+       class="wire"
+       x1="928"
+       y1="322"
+       x2="928"
+       y2="332"
+       id="line70" />
+    <text
+       class="pin-lbl"
+       x="918"
+       y="343"
+       id="text71">rst</text>
+  </g>
+  <g
+     id="g92"
+     transform="translate(175.77447,17.39444)">
+    <rect
+       class="reg-box"
+       x="835"
+       y="378"
+       width="135"
+       height="86"
+       id="rect71" />
+    <text
+       class="box-title"
+       x="902"
+       y="402"
+       id="text72">i_ZFLAG</text>
+    <text
+       class="box-sub"
+       x="932.20831"
+       y="457.76736"
+       id="text73">REG (N = 1)</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="419"
+       id="text74">d_in</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="447"
+       id="text75">en</text>
+    <text
+       class="pin-lbl"
+       x="932"
+       y="419"
+       id="text76">d_out</text>
+    <polygon
+       points="878,455 884,464 872,464 "
+       fill="none"
+       stroke="#1e293b"
+       stroke-width="1.5"
+       id="polygon77" />
+    <text
+       class="pin-lbl"
+       x="868"
+       y="476"
+       id="text78">clk</text>
+    <line
+       class="wire"
+       x1="928"
+       y1="464"
+       x2="928"
+       y2="474"
+       id="line78" />
+    <text
+       class="pin-lbl"
+       x="918"
+       y="485"
+       id="text79">rst</text>
+  </g>
+  <g
+     id="g93"
+     transform="translate(175.77447,17.897913)">
+    <rect
+       class="reg-box"
+       x="835"
+       y="508"
+       width="135"
+       height="86"
+       id="rect79" />
+    <text
+       class="box-title"
+       x="902"
+       y="532"
+       id="text80">i_VALID</text>
+    <text
+       class="box-sub"
+       x="930.69794"
+       y="587.76733"
+       id="text81">REG (N = 1)</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="549"
+       id="text82">d_in</text>
+    <text
+       class="pin-lbl"
+       x="842"
+       y="577"
+       id="text83">en</text>
+    <text
+       class="pin-lbl"
+       x="932"
+       y="549"
+       id="text84">d_out</text>
+    <polygon
+       points="872,594 878,585 884,594 "
+       fill="none"
+       stroke="#1e293b"
+       stroke-width="1.5"
+       id="polygon85" />
+    <text
+       class="pin-lbl"
+       x="868"
+       y="606"
+       id="text86">clk</text>
+    <line
+       class="wire"
+       x1="928"
+       y1="594"
+       x2="928"
+       y2="604"
+       id="line86" />
+    <text
+       class="pin-lbl"
+       x="918"
+       y="615"
+       id="text87">rst</text>
+  </g>
+  <g
+     id="g101"
+     transform="translate(136.77447,17.897913)">
+    <line
+       class="bus"
+       x1="1011.205"
+       y1="272.01865"
+       x2="1183.7909"
+       y2="272.01865"
+       marker-end="url(#arrow)"
+       id="line87" />
+    <line
+       class="slash"
+       x1="1089.2847"
+       y1="278"
+       x2="1097.2847"
+       y2="266"
+       id="line88" />
+    <text
+       class="width-lbl"
+       x="1088.2777"
+       y="295.22223"
+       id="text88">8</text>
+    <text
+       class="port-lbl"
+       x="1084.3779"
+       y="250"
+       id="text89">outdata[7:0]</text>
+  </g>
+  <g
+     id="g98"
+     transform="translate(136.77447,17.897913)">
+    <line
+       class="wire"
+       x1="1010.7518"
+       y1="415"
+       x2="1182.7518"
+       y2="415"
+       marker-end="url(#arrow)"
+       id="line89" />
+    <text
+       class="port-lbl"
+       x="1083.9717"
+       y="406"
+       id="text90">zflag</text>
+  </g>
+  <g
+     id="g99"
+     transform="translate(136.77447,17.897913)">
+    <line
+       class="wire"
+       x1="1010.7518"
+       y1="545"
+       x2="1182.7518"
+       y2="545"
+       marker-end="url(#arrow)"
+       id="line90" />
+    <text
+       class="port-lbl"
+       x="1084.3779"
+       y="536"
+       id="text91">out_valid</text>
+  </g>
+  <g
+     id="g107"
+     transform="translate(9.7744719,17.897913)">
+    <text
+       class="ctrl-lbl"
+       x="811.37152"
+       y="598"
+       id="text64">valid_reg_in</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+       d="m 801.77952,609.45313 h 180.99826 v -64.94792 h 15.60764"
+       id="path94" />
+  </g>
+  <g
+     id="g110"
+     transform="translate(9.7744719,17.897913)">
+    <text
+       class="ctrl-lbl"
+       x="811.37152"
+       y="572"
+       id="text63">zflag_reg_in</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+       d="m 801.52778,579.74826 h 142.2309 V 413.015 l 54.7692,-0.03"
+       id="path95"
+       sodipodi:nodetypes="cccc" />
+  </g>
+  <g
+     id="g96"
+     transform="translate(136.146,17.897913)">
+    <text
+       class="ctrl-lbl"
+       x="827.67706"
+       y="445.99304"
+       id="text77">'1'</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+       d="m 850.5046,443.40874 h 20.6485"
+       id="path96" />
+  </g>
+  <g
+     id="g96-1"
+     transform="translate(135.72404,147.84948)">
+    <text
+       class="ctrl-lbl"
+       x="827.67706"
+       y="445.99304"
+       id="text77-2"
+       style="font-size:11.5px;font-family:'DejaVu Sans Mono', monospace;fill:#5b21b6">'1'</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl-35);paint-order:markers stroke fill"
+       d="m 850.5046,443.40874 h 20.6485"
+       id="path96-7" />
+  </g>
+  <g
+     id="g105"
+     transform="translate(9.7744719,17.897913)">
+    <text
+       class="ctrl-lbl"
+       x="811.37152"
+       y="546"
+       id="text62">outdata_reg_en</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+       d="M 802.53473,553.31597 H 931.92709 V 301.07639 h 65.95486"
+       id="path97"
+       sodipodi:nodetypes="cccc" />
+  </g>
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:3.449;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow);paint-order:markers stroke fill"
+     d="M 791.31548,289.26944 H 1006.6495"
+     id="path101"
+     sodipodi:nodetypes="cc" />
+  <g
+     id="g103"
+     transform="translate(91.840444,17.897913)">
+    <g
+       id="g102">
+      <rect
+         class="comb-box"
+         x="712"
+         y="325"
+         width="86"
+         height="44"
+         id="rect53" />
+      <text
+         class="box-title"
+         x="755"
+         y="352"
+         id="text54">== 0x00</text>
+    </g>
+    <path
+       style="fill:none;stroke:#1e293b;stroke-width:3.449;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow);paint-order:markers stroke fill"
+       d="m 756.21528,272.2526 v 50.59896"
+       id="path102" />
+  </g>
+  <g
+     id="g109"
+     transform="translate(9.7744719,17.897913)">
+    <text
+       class="ctrl-lbl"
+       x="770.06598"
+       y="512"
+       id="text55">is_zero</text>
+    <path
+       style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+       d="m 836.62026,369.89296 v 148.8116 h -91.49421 v 14.95237"
+       id="path108" />
+  </g>
+  <path
+     style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+     d="M 16.774472,606.73617 H 564.4359"
+     id="path110"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;stroke:#6d28d9;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-ctrl);paint-order:markers stroke fill"
+     d="M 565.28233,625.38033 H 174.77447 V 174.7727 h 25"
+     id="path111"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 154.77447,135.89791 v 147 h 257"
+     id="path101-6"
+     sodipodi:nodetypes="ccc" />
+  <path
+     style="fill:none;stroke:#6d28d9;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+     d="M 155.02599,194.12218 Z"
+     id="path112" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 632.53805,171.458 h 81.15706"
+     id="path116"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 332.41281,132.89791 h 78.73796"
+     id="path117"
+     sodipodi:nodetypes="cc" />
+  <g
+     id="g131"
+     transform="translate(9.7744719,17.897913)">
+    <g
+       id="g129"
+       transform="translate(3.3984375,0.12586806)">
+      <line
+         class="slash"
+         x1="389.24451"
+         y1="322.08096"
+         x2="397.24451"
+         y2="310.08096"
+         id="line129" />
+      <text
+         class="width-lbl"
+         x="390.29367"
+         y="307.92236"
+         id="text32">9</text>
+    </g>
+    <g
+       id="g130">
+      <path
+         style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+         d="M 442,292.70094 V 315 h -87 v 26"
+         id="path118"
+         sodipodi:nodetypes="cccc" />
+    </g>
+  </g>
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 344.77447,132.89791 v 115 h 67"
+     id="path120"
+     sodipodi:nodetypes="ccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="M 154.77447,135.89791 V 57.897913 h 500 v 61.999997 h 57.61184"
+     id="path121"
+     sodipodi:nodetypes="ccccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 153.95847,217.89791 h 205.816 v -20 h 52"
+     id="path122"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="M 16.774472,135.89791 H 198.18202"
+     id="path123"
+     sodipodi:nodetypes="cc" />
+  <g
+     id="g124"
+     transform="translate(-1.1700191,153.33299)">
+    <line
+       class="slash"
+       x1="414.39795"
+       y1="303.95511"
+       x2="426.39795"
+       y2="297.95511"
+       id="line123" />
+    <text
+       class="width-lbl"
+       x="402.75397"
+       y="304.71829"
+       id="text123">9</text>
+    <path
+       style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+       d="m 419.72574,292.70094 v 38.70722"
+       id="path124"
+       sodipodi:nodetypes="cc" />
+  </g>
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 675.96252,492.67328 h 36.81195"
+     id="path125"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 418.55572,463.00208 h 127 v -80.10417 h 167.21875"
+     id="path126"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 527.13835,522.81153 h 53.41737 v -80.10462 h 132.21875"
+     id="path127"
+     sodipodi:nodetypes="cccc" />
+  <g
+     id="g127"
+     transform="translate(-17.180821,90.591265)">
+    <line
+       class="slash"
+       x1="566"
+       y1="438"
+       x2="574"
+       y2="426"
+       id="line127" />
+    <text
+       class="width-lbl"
+       x="566"
+       y="423"
+       id="text127">8</text>
+  </g>
+  <g
+     id="g128"
+     transform="translate(125.40609,60.944943)">
+    <line
+       class="slash"
+       x1="566"
+       y1="438"
+       x2="574"
+       y2="426"
+       id="line128" />
+    <text
+       class="width-lbl"
+       x="566"
+       y="423"
+       id="text128">8</text>
+  </g>
+  <g
+     id="g134"
+     transform="translate(125.82482,17.897913)">
+    <g
+       id="g132"
+       transform="translate(3.3984375,0.12586806)">
+      <line
+         class="slash"
+         x1="389.24451"
+         y1="322.08096"
+         x2="397.24451"
+         y2="310.08096"
+         id="line131" />
+      <text
+         class="width-lbl"
+         x="390.29367"
+         y="307.92236"
+         id="text131">9</text>
+    </g>
+    <g
+       id="g133">
+      <path
+         style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+         d="M 442,292.70094 V 315 h -87 v 26"
+         id="path132"
+         sodipodi:nodetypes="cccc" />
+    </g>
+  </g>
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="M 16.774472,567.89791 H 563.1073"
+     id="path134"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:2.36236;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 539.77447,567.89791 v -37 h 215 v -26.72554"
+     id="path135"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;stroke:#1e293b;stroke-width:1.619;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Dot);marker-end:url(#arrow-0);paint-order:markers stroke fill"
+     d="m 244.77447,567.89791 v -170 h 62.71864"
+     id="path136"
+     sodipodi:nodetypes="ccc" />
+</svg>
