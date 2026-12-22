@@ -46,7 +46,7 @@ signal ashift_right   : std_logic_vector(7 downto 0);
 -- The results will be recovered by the truncation to 8-bit.
 signal first_operand  : signed(8 downto 0);
 signal second_operand : signed(8 downto 0);
-signal add_sub_result : signed(8 downto 0) := (others => '0');
+signal add_sub_result : signed(8 downto 0);
 signal addition       : std_logic_vector(7 downto 0);
 signal compare        : std_logic_vector(7 downto 0);
 
